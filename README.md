@@ -58,3 +58,4 @@ and should work as-is on Android 16.
 
 To restyle toward your iOS look: panel color + corner radius live in
 `OverlayService.showPanel()`, the active-toggle blue (`#0A84FF`) is in `makeToggle()`.
+.
