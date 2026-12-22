@@ -34,7 +34,7 @@ With CLI + Android SDK installed: `gradle assembleDebug` (APK lands in
 1. Sideload `app-debug.apk` (or `adb install app-debug.apk`).
 2. Open the app. It checks root on launch — grant **su** to it in KernelSU when prompted.
 3. Tap **Start Control Center**, grant **"Display over other apps"**, tap Start again.
-4. Swipe down from the **top-right edge**.
+4. Swipe down from the. **top-right edge**.
 
 Grant the overlay permission instantly via root instead of digging through menus:
 ```bash
